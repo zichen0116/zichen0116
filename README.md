@@ -20,6 +20,12 @@
 ---
 
 <p align="center">
+  <a href="https://github.com/zichen0116/commit-coast"><img src="./commit-coast.svg" alt="Commit Coast — a pixel train passing my GitHub contribution calendar in moonlight" width="900"/></a>
+  <br/>
+  <a href="https://github.com/zichen0116/commit-coast"><strong>Commit Coast</strong></a> · <a href="https://zichen0116.github.io/commit-coast/?theme=midnight">Make your own railway</a>
+</p>
+
+<p align="center">
   <img src="./assets/TechStackBanner.png" alt="Tech Stack Banner" width="900"/>
 </p>
 
